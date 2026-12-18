@@ -138,7 +138,7 @@
     },
     "Handlers": {
       "mimeTypes": {
-        "application/pdf": { "action": 0, "extensions": ["pdf"] }
+        "application/pdf": { "action": "saveToDisk", "ask": false }
       }
     }
   }
