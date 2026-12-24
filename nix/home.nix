@@ -134,6 +134,8 @@ let
                 set -g copy-command '${pkgs.wl-clipboard}/bin/wl-copy'
 
                 bind-key -T copy-mode-vi "o" send-keys -X copy-pipe-and-cancel "sed s/##/####/g | xargs -I {} tmux run-shell -b 'cd #{pane_current_path}; xdg-open \"{}\" > /dev/null'"
+
+                set -g bell-action none
       '';
     };
     programs.htop.enable = true;
